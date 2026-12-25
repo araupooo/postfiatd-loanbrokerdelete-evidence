@@ -1,0 +1,10 @@
+$ git clone pack21 clone-loanbrokerdelete
+$ cd clone-loanbrokerdelete && git rev-parse HEAD
+3810f8ff464db9a1fd60add79bb56d1f27c72b60
+$ python3 evidence/2026-12-26-loanbrokerdelete/harness/model.py > /tmp/harness-out.json 2>/tmp/harness-err.log; echo exit:$?; cat /tmp/harness-err.log
+exit:0
+HARNESS PASS: 48/48 cases passed
+digest: de81ddca3bd4d0e15c4c983c295928e7056b0eb0eff16e65deae1a006f17c0a8
+$ cmp /tmp/harness-out.json evidence/2026-12-26-loanbrokerdelete/logs/harness.json && echo JSON_BYTE_IDENTICAL
+JSON_BYTE_IDENTICAL
+CLEAN CLONE PASS
