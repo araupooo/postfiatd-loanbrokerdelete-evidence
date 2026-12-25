@@ -1,0 +1,249 @@
+{
+  "cases": [
+    {
+      "case": "tx_format_type75_delegatable_required_id",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "feature_lending_protocol_off_disabled",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "feature_lending_deps_off_disabled",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "flags_universal_only_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "flags_specific_bit_invalid",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_zero_broker_id_invalid",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_nonzero_broker_id_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_broker_id_boundary_values_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_missing_broker_no_entry",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_not_owner_no_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_owner_clean_success",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_owner_count_one_obligations",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_owner_count_large_obligations",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_missing_vault_bad_ledger",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_debt_rounded_nonzero_obligations",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_debt_dust_rounds_to_zero_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_debt_exact_scale_unit_obligations",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_debt_zero_skips_rounding_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_debt_negative_rounded_nonzero_obligations",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_debt_negative_dust_rounds_to_zero_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_cover_positive_owner_deep_frozen_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_cover_positive_owner_not_frozen_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_cover_zero_frozen_check_skipped",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_cover_negative_frozen_check_skipped",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_missing_before_owner",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_owner_before_owner_count",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_owner_count_before_vault",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_vault_before_debt",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_debt_before_cover_freeze",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_owner_count_before_debt_and_freeze",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_missing_broker_bad_ledger",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_missing_vault_bad_ledger",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_dir_remove_owner_fail_bad_ledger",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_dir_remove_vault_fail_bad_ledger",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_order_dir_owner_before_dir_vault",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_cover_send_failure_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_cover_zero_send_still_attempted",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_cover_positive_sent_to_owner_fee_waived",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_remove_empty_holding_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_order_send_before_remove_holding",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_pseudo_account_missing_bad_ledger",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_pseudo_balance_obligations",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_pseudo_owner_count_obligations",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_pseudo_directory_obligations",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_order_pseudo_balance_before_count_and_dir",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_owner_missing_after_erasure_bad_ledger",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_owner_count_decreases_by_two",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_success_effects_in_source_order",
+      "detail": "ok",
+      "pass": true
+    }
+  ],
+  "digest": "de81ddca3bd4d0e15c4c983c295928e7056b0eb0eff16e65deae1a006f17c0a8",
+  "overall_pass": true,
+  "passed": 48,
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "total": 48
+}
